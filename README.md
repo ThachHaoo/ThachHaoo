@@ -109,11 +109,11 @@ Sunday                   1471 commits        ███░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Markdown                 11 hrs 55 mins      ███████████████░░░░░░░░░░   58.44 % 
-Java                     4 hrs 30 mins       ██████░░░░░░░░░░░░░░░░░░░   22.09 % 
-YAML                     1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.20 % 
-Other                    1 hr 11 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
-SQL                      21 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+Markdown                 15 hrs 14 mins      ███████████████░░░░░░░░░░   61.23 % 
+Java                     3 hrs 41 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.83 % 
+YAML                     2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
+TypeScript               1 hr 35 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.41 % 
+Other                    40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
 ```
 
 **I Mostly Code in JavaScript** 
@@ -133,7 +133,7 @@ C                        1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/ThachHaoo/ThachHaoo/main/assets/bar_graph.png)
 
 
- Last Updated on 02/07/2026 02:04:53 UTC
+ Last Updated on 03/07/2026 01:49:14 UTC
 <!--END_SECTION:waka-->
 
 <!--
