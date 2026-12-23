@@ -1,152 +1,40 @@
-# Hi, I'm ThachHaoo
+# Hi, I'm Hiệp (Knight) 👋
 
-A third-year Software Engineering student from Vietnam. I'm building modern applications with React, Node.js (NestJS), C# WinUI, and Kotlin.
+Software Engineering student in Ho Chi Minh City, Vietnam.
+I build web applications, mostly with TypeScript, React and Java Spring Boot.
 
-## About Me
+## Projects
 
-[![](https://visitor-badge.laobi.icu/badge?page_id=ThachHaoo.ThachHaoo)](https://github.com/ThachHaoo)
-[![Mail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:tanhiep24135@gmail.com)
-[![](https://img.shields.io/github/stars/ThachHaoo?color=fefb7b&logo=github)](https://github.com/ThachHaoo?tab=repositories)
-[![](https://img.shields.io/github/followers/ThachHaoo?color=27da6b&logo=github)](https://github.com/ThachHaoo?tab=followers)
+### [LeeTKOB](https://github.com/tkob-team/LeeTKOB) · in progress
+An online judge for programming classes. It runs student code in a Docker sandbox, then uses an LLM to check code constraints that tests cannot catch. Uncertain and flagged results go to a teaching assistant before grades are published.
 
----
+- **My part:** most of the React frontend and the Python LLM checker, plus parts of the Spring Boot backend and the load tests.
+- **Result:** grading two jobs at once cut p95 time-to-verdict from 187 s to 123 s in our 80-student load test.
+- **Stack:** React, TypeScript, Spring Boot, Python, PostgreSQL, Docker, Gemini API
+- [Live site](https://tkob-leetkob.duckdns.org)
 
-## Tools
+### Tickefy · Software Design course
+A concert ticketing platform built as microservices, designed for the traffic spike when ticket sales open.
 
-<a href="https://github.com" target="_blank"> 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="40" height="40"/> 
-</a> 
-<a href="https://code.visualstudio.com/" target="_blank"> 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/> 
-</a> 
-<a href="https://visualstudio.microsoft.com/" target="_blank"> 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" alt="visualstudio" width="40" height="40"/> 
-</a> 
-<a href="https://developer.android.com/studio" target="_blank"> 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" alt="androidstudio" width="40" height="40"/> 
-</a>
-<a href="https://postman.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
-</a> 
-<a href="https://www.figma.com/" target="_blank"> 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="figma" width="40" height="40"/> 
-</a>
-<a href="https://git-scm.com/" target="_blank"> 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="git" width="40" height="40"/> 
-</a>
-<a href="https://www.docker.com/" target="_blank"> 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/> 
-</a>
+- **My part:** the auth, inventory and order services, and most of the customer website and admin dashboard. I also helped decide the Saga, caching and messaging design.
+- **No overselling:** a Redis Lua script checks stock and the per-user limit, then reserves tickets in one atomic step.
+- **Consistency across services:** the order service orchestrates a Saga and releases reserved tickets when creating the payment fails. Events reach RabbitMQ through an outbox table.
+- **Stack:** Java, Spring Boot, PostgreSQL, Redis, RabbitMQ, Next.js, React, TypeScript
+- [Backend](https://github.com/software-design-138gogo/tickefy-backend) · [Web](https://github.com/software-design-138gogo/tickefy-web)
 
-## Technology Stack
+### [TKQR-in](https://github.com/tkob-team/tkob-qr-order-system) · Web Development course
+A multi-tenant restaurant ordering platform. Guests scan a QR code at their table to order and pay; owners, waiters and kitchen staff each get their own workspace.
 
-### 🚀 Languages & Core
-<a href="https://www.java.com" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
-<a href="https://isocpp.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cpp" width="40" height="40"/> </a>
-<a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-<a href="https://www.typescriptlang.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>
-<a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a>
-<a href="https://www.python.org" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a>
-<a href="https://kotlinlang.org" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="kotlin" width="40" height="40"/> </a>
+- **My part:** led development of the restaurant web app (menu, tables, orders, kitchen display, analytics) and contributed to the customer app.
+- **Stack:** Next.js, TypeScript, NestJS, PostgreSQL, Redis, Socket.IO
+- [Customer app](https://tkob-qr-order-system-web-customer.vercel.app/) · [Restaurant app](https://tkob-qrorder-system.vercel.app/)
 
-### 🌐 Web & App Development
-<a href="https://reactjs.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="40" height="40"/> </a>
-<a href="https://nextjs.org/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/> </a>
-<a href="https://nestjs.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" alt="nestjs" width="40" height="40"/> </a>
-<a href="https://tailwindcss.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" alt="tailwind" width="40" height="40"/> </a>
-<a href="https://dotnet.microsoft.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" alt="dotnet" width="40" height="40"/> </a>
+## How I work
 
-### 💾 Database & Cloud
-<a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="sqlserver" width="40" height="40"/> </a>
-<a href="https://firebase.google.com/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="firebase" width="40" height="40"/> </a>
-<a href="https://aws.amazon.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a>
-<a href="https://redis.io" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" alt="redis" width="40" height="40"/> </a>
+I use AI-assisted development, and I review and test what I ship.
 
-### 🛠️ DevOps & Message Broker (Learning)
-<a href="https://www.jenkins.io/" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="jenkins" width="40" height="40"/> </a>
-<a href="https://kafka.apache.org/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a>
-<a href="https://www.rabbitmq.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/rabbitmq/rabbitmq-icon.svg" alt="rabbitmq" width="40" height="40"/> </a>
-<a href="https://kubernetes.io" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/> </a>
-<a href="https://grafana.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a>
-<a href="https://www.java.com" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
-<a href="https://spring.io/projects/spring-boot" target="_blank"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="spring" width="40" height="40"/> </a>
+## Contact
 
----
-## Stats
+[Email](mailto:tanhiep24135@gmail.com)
 
-![](./profile/stats.svg)
-
-<p><img src="https://streak-stats.demolab.com?user=ThachHaoo&theme=material-palenight&hide_border=false" alt="ThachHaoo" /></p>
-
-![](./profile/top-langs.svg)
-
-![](./profile/trophy.svg)
-
-<!--START_SECTION:waka-->
-**I'm an Early 🐤** 
-
-```text
-🌞 Morning                1488 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.82 % 
-🌆 Daytime                5451 commits        ███████████░░░░░░░░░░░░░░   43.31 % 
-🌃 Evening                3788 commits        ████████░░░░░░░░░░░░░░░░░   30.10 % 
-🌙 Night                  1858 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-```
-📅 **I'm Most Productive on Saturday** 
-
-```text
-Monday                   1305 commits        ███░░░░░░░░░░░░░░░░░░░░░░   10.37 % 
-Tuesday                  1110 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.82 % 
-Wednesday                2065 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
-Thursday                 1664 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.22 % 
-Friday                   2358 commits        █████░░░░░░░░░░░░░░░░░░░░   18.74 % 
-Saturday                 2612 commits        █████░░░░░░░░░░░░░░░░░░░░   20.75 % 
-Sunday                   1471 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
-```
-
-
-📊 **This Week I Spent My Time On** 
-
-```text
-💬 Programming Languages: 
-Markdown                 4 hrs 25 mins       █████████████░░░░░░░░░░░░   53.04 % 
-TypeScript               1 hr 34 mins        █████░░░░░░░░░░░░░░░░░░░░   18.93 % 
-YAML                     58 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
-Java                     26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.24 % 
-Git Config               16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.34 % 
-```
-
-**I Mostly Code in JavaScript** 
-
-```text
-JavaScript               7 repos             ████████░░░░░░░░░░░░░░░░░   30.43 % 
-TypeScript               4 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.39 % 
-Python                   3 repos             ███░░░░░░░░░░░░░░░░░░░░░░   13.04 % 
-Kotlin                   1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
-C                        1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.35 % 
-```
-
-
-
-**Timeline**
-
-![Lines of Code chart](https://raw.githubusercontent.com/ThachHaoo/ThachHaoo/main/assets/bar_graph.png)
-
-
- Last Updated on 05/07/2026 01:52:53 UTC
-<!--END_SECTION:waka-->
-
-<!--
-**ThachHaoo/ThachHaoo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub stats](./profile/stats.svg)
