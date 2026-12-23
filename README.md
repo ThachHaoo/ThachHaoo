@@ -36,4 +36,7 @@ I use AI-assisted development, and I review and test what I ship.
 ## Contact
 
 [Email](mailto:tanhiep24135@gmail.com) · [LinkedIn](https://www.linkedin.com/in/tan-hiep-le/)
+
+## GitHub stats
+
 ![GitHub stats](./profile/stats.svg)
